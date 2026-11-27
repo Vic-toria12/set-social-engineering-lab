@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding='UTF-8'?>
+<harvester>
+   URL=http://192.168.56.102/dvwa/login.php
+   <url>      <param>username=Victoria</param>
+      <param>password=Victoria12345678$$$</param>
+      <param>Login=Login</param>
+   </url>
+   <url>      <param>username=anekevictoria444@gmail.com</param>
+      <param>password=aneke12345678$$</param>
+      <param>Login=Login</param>
+   </url>
+</harvester>

@@ -1,0 +1,17 @@
+# Sensitive or generated artifacts
+*.xml
+*.log
+*.pcap
+*.pcapng
+*.key
+*.pem
+.env
+.env.*
+secrets/
+private/
+raw-output/
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
